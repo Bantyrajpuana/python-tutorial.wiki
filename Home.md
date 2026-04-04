@@ -11,4 +11,4 @@ it is python library used for working with array..
 it also has functions working in domain of linear algebra, Fourier transform and matrices..
 it was created in 2005 by Travis oliphant . it is an open source project and you can use easily.
 
-dev/Untitled1.ipynb
+#dev/Untitled1.ipynb
